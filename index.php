@@ -48,7 +48,7 @@ theme_header([
         <div style="position:relative; max-width:420px; margin:0 auto;">
           <div class="hero-card-main">
             <div class="hero-card-img">
-              <img src="images/photo-1587040273238-9ba47c714796.jpg" alt="Care professional" style="width:100%;height:100%;object-fit:cover;border-radius:0;"/>
+              <img src="images/photo-1587040273238-9ba47c714796.jpg" alt="Care professional" style="width:100%;height:100%;object-fit:cover;border-radius:0;object-position:center top;"/>
             </div>
             <div class="hero-card-body">
               <h4>Professional Care at Home</h4>

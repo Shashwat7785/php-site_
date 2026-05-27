@@ -184,14 +184,14 @@ function theme_header(array $page = []): void
 <!-- PAGE HEADER -->
 <div class="page-header">
   <div class="container">
-    <nav aria-label="breadcrumb">
+    <!-- <nav aria-label="breadcrumb">
       <ol class="breadcrumb-custom">
         <?php foreach ($page['breadcrumb'] as $crumb): ?>
           <li><?php if (isset($crumb['url'])): ?><a href="<?= htmlspecialchars($crumb['url'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($crumb['label'], ENT_QUOTES, 'UTF-8') ?></a><?php else: ?><?= htmlspecialchars($crumb['label'], ENT_QUOTES, 'UTF-8') ?><?php endif; ?></li>
           <?php if ($crumb !== end($page['breadcrumb'])): ?><li class="breadcrumb-sep">›</li><?php endif; ?>
         <?php endforeach; ?>
       </ol>
-    </nav>
+    </nav> -->
     <h1 class="mt-2"><?= htmlspecialchars($page['page_title'] ?? 'Page', ENT_QUOTES, 'UTF-8') ?></h1>
     <?php if (isset($page['page_subtitle'])): ?>
       <p style="color:var(--text-light);max-width:560px;margin-top:.5rem;"><?= htmlspecialchars($page['page_subtitle'], ENT_QUOTES, 'UTF-8') ?></p>

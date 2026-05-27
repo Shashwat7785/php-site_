@@ -6,7 +6,7 @@ theme_header([
   'title' => 'About Us – Sukrida Elderly Care',
   'description' => 'Learn about Sukrida\'s mission, values, and the compassionate team behind our elderly care services.',
   'active_nav' => 'about',
-  'page_title' => 'About Sukrida',
+  'page_title' => 'About Us',
   'page_subtitle' => 'We are a family of caregivers dedicated to making every senior\'s life better, safer, and more joyful.',
   'breadcrumb' => [
     ['label' => 'Home', 'url' => 'index.php'],
@@ -127,7 +127,9 @@ theme_header([
     <div class="row g-4 justify-content-center">
       <div class="col-sm-6 col-lg-3">
         <div class="team-card">
-          <div class="team-avatar"><div class="team-avatar-initials">AK</div></div>
+          <div class="team-avatar">
+            <img src="images/person1.jpeg" alt="Ananya Krishnan" class="avatar-img">
+          </div>
           <div class="team-info">
             <h5>Ananya Krishnan</h5>
             <div class="role">Founder & CEO</div>
@@ -137,7 +139,7 @@ theme_header([
       </div>
       <div class="col-sm-6 col-lg-3">
         <div class="team-card">
-          <div class="team-avatar" style="background:linear-gradient(135deg,#a8e6cf,#56ab91)"><div class="team-avatar-initials">RM</div></div>
+          <div class="team-avatar" style="background:linear-gradient(135deg,#a8e6cf,#56ab91)"><img src="images/new-portrait-7-800x800-1.jpg" alt="Ananya Krishnan" class="avatar-img"></div>
           <div class="team-info">
             <h5>Rajesh Mohan</h5>
             <div class="role">Head of Care Operations</div>
@@ -147,7 +149,7 @@ theme_header([
       </div>
       <div class="col-sm-6 col-lg-3">
         <div class="team-card">
-          <div class="team-avatar" style="background:linear-gradient(135deg,#ffecd2,#fcb69f)"><div class="team-avatar-initials">SP</div></div>
+          <div class="team-avatar" style="background:linear-gradient(135deg,#ffecd2,#fcb69f)"><img src="images/new-portrait-7-800x800-1.jpg" alt="Ananya Krishnan" class="avatar-img"></div>
           <div class="team-info">
             <h5>Sunita Pillai</h5>
             <div class="role">Lead Care Coordinator</div>
@@ -157,7 +159,7 @@ theme_header([
       </div>
       <div class="col-sm-6 col-lg-3">
         <div class="team-card">
-          <div class="team-avatar" style="background:linear-gradient(135deg,#d4c5f9,#9b8fd4)"><div class="team-avatar-initials">VR</div></div>
+          <div class="team-avatar" style="background:linear-gradient(135deg,#d4c5f9,#9b8fd4)"><img src="images/person2.jpeg" alt="Ananya Krishnan" class="avatar-img"></div>
           <div class="team-info">
             <h5>Vikram Reddy</h5>
             <div class="role">Medical Advisor</div>

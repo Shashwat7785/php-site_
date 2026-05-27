@@ -20,31 +20,163 @@ function theme_header(array $page = []): void
 <body>
 
 <!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-custom">
+<nav class="navbar navbar-expand-lg navbar-light navbar-custom py-2">
   <div class="container">
-    <div class="d-flex align-items-center justify-content-between w-100">
-      <a href="index.php" class="navbar-brand-custom">
-        <div class="brand-icon">
-          <svg viewBox="0 0 24 24" fill="white" width="22" height="22"><path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"/></svg>
-        </div>
-        Sukri<span>da</span>
-      </a>
-      <button class="navbar-toggler border-0 d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse d-lg-flex align-items-center justify-content-end" id="navMenu">
-        <ul class="navbar-nav align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
-          <li class="nav-item"><a class="nav-link-custom<?= $activeNav === 'home' ? ' active' : '' ?>" href="index.php">Home</a></li>
-          <li class="nav-item"><a class="nav-link-custom<?= $activeNav === 'about' ? ' active' : '' ?>" href="about.php">About Us</a></li>
-          <li class="nav-item"><a class="nav-link-custom<?= $activeNav === 'services' ? ' active' : '' ?>" href="services.php">Services</a></li>
-          <li class="nav-item"><a class="nav-link-custom<?= $activeNav === 'resources' ? ' active' : '' ?>" href="resources.php">Resources</a></li>
-          <li class="nav-item"><a class="nav-link-custom<?= $activeNav === 'contact' ? ' active' : '' ?>" href="contact.php">Contact</a></li>
-          <li class="nav-item"><a class="nav-link-custom nav-cta<?= $activeNav === 'booking' ? ' active' : '' ?>" href="booking.php">Book a Consultation</a></li>
-        </ul>
-      </div>
+
+    <!-- Logo -->
+    <a href="index.php" class="navbar-brand">
+      <img src="images/sukrida-logo-1.png"
+           alt="Sukrida Home & Elder Care"
+           class="navbar-logo">
+    </a>
+
+    <!-- Hamburger -->
+    <button class="navbar-toggler border-0 shadow-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu"
+            aria-controls="navMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="navMenu">
+
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+
+        <li class="nav-item">
+          <a class="nav-link-custom <?= $activeNav === 'home' ? 'active' : '' ?>"
+             href="index.php">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link-custom <?= $activeNav === 'about' ? 'active' : '' ?>"
+             href="about.php">About Us</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link-custom <?= $activeNav === 'services' ? 'active' : '' ?>"
+             href="services.php">Services</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link-custom <?= $activeNav === 'resources' ? 'active' : '' ?>"
+             href="resources.php">Resources</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link-custom <?= $activeNav === 'contact' ? 'active' : '' ?>"
+             href="contact.php">Contact</a>
+        </li>
+
+        <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+          <a class="btn nav-btn"
+             href="booking.php">
+             Book Consultation
+          </a>
+        </li>
+
+      </ul>
+
     </div>
   </div>
 </nav>
+<style>
+    /* NAVBAR */
+  .navbar-custom {
+      background: #fff;
+      border-bottom: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+  }
+
+  /* LOGO */
+  .navbar-logo {
+      height: 52px;
+      width: auto;
+  }
+
+  /* NAV LINKS */
+  .nav-link-custom {
+      display: inline-block;
+      padding: 10px 18px;
+      color: #1f2937;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s ease;
+      position: relative;
+  }
+
+  .nav-link-custom:hover {
+      color: #4a73c9;
+  }
+
+  .nav-link-custom.active {
+      color: #4a73c9;
+  }
+
+  .nav-link-custom.active::after {
+      content: '';
+      position: absolute;
+      left: 18px;
+      bottom: 4px;
+      width: calc(100% - 36px);
+      height: 2px;
+      background: #4a73c9;
+      border-radius: 10px;
+  }
+
+  /* CTA BUTTON */
+  .nav-btn {
+      background: #4a73c9;
+      color: white;
+      padding: 12px 22px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: 0.3s ease;
+  }
+
+  .nav-btn:hover {
+      background: #355bb0;
+      color: white;
+  }
+
+  /* TOGGLER */
+  .navbar-toggler {
+      padding: 4px 8px;
+  }
+
+  /* MOBILE MENU */
+  @media (max-width: 991px) {
+
+      .navbar-collapse {
+          background: white;
+          margin-top: 15px;
+          padding: 18px;
+          border-radius: 16px;
+          box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      }
+
+      .navbar-nav {
+          align-items: flex-start !important;
+      }
+
+      .nav-link-custom {
+          width: 100%;
+          padding: 14px 10px;
+      }
+
+      .nav-btn {
+          width: 100%;
+          text-align: center;
+          margin-top: 10px;
+      }
+  }
+</style>
 
 <?php
   if (isset($page['breadcrumb']) && is_array($page['breadcrumb'])) {
@@ -80,8 +212,7 @@ function theme_footer(): void
     <div class="row gy-5">
       <div class="col-lg-4">
         <div class="footer-brand">
-          <div class="brand-icon"><svg viewBox="0 0 24 24" fill="white" width="22" height="22"><path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"/></svg></div>
-          Sukri<span>da</span>
+          <img src="images/sukrida-logo-1.png" alt="Sukrida Home & Elder Care" class="footer-logo">
         </div>
         <p>Compassionate elderly care services that help seniors live with dignity, comfort and joy.</p>
         <div class="social-links">
@@ -131,7 +262,7 @@ function theme_footer(): void
   </div>
   <div class="footer-bottom mt-5">
     <div class="container d-flex flex-wrap justify-content-between gap-2">
-      <span>&copy; 2025 Sukrida. All rights reserved.</span>
+      <span>&copy; <?php echo date("Y"); ?> Sukrida. All rights reserved.</span>
       <span><a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms of Service</a></span>
     </div>
   </div>

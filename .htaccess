@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# Backward compatibility: redirect old .html routes to .php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(about|booking|contact|index|resources|services)\.html$ $1.php [R=301,L,NC]
